@@ -1,0 +1,26 @@
+NXP Software Content Register
+
+Name: dm-p3t1035xuk-p3t2030xuk-temperature-sensor-i2c-3c-bus-demo-app
+Version: 1.0
+Outgoing License: BSD-3-Clause
+License File: LICENSE.txt
+Description: This example provides CMSIS Compliant APIs to configure P3T1035xUK-ARD, P3T2030xUK-ARD i2c, i3c bus temperature sensor board for FRDM-MCXN947, and FRDM-MCXA153.
+Release location: https://github.com/nxp-appcodehub/dm-p3t1035xuk-p3t2030xuk-temperature-sensor-i2c-3c-bus-demo-app
+Origin: NXP (BSD-3-Clause)
+        ARM CMSIS 6.1.0 (Apache-2.0) - https://github.com/ARM-software/CMSIS_6/releases/tag/v6.1.0
+
+
+Windows Tools: P3T1035XUK4.msi
+Version: 1.0
+Outgoing License: BSD-3-Clause
+License File: LICENSE.txt
+Description: This GUI demonstrates how to configure and use P3T1035xUK and P3T2030xUK baord features for FRDM-MCXA153 and FRDM-MCXN947
+Location: dm-p3t1035xuk-p3t2030xuk-temperature-sensor-i2c-3c-bus-demo-app/GUI/host_setup/setup.exe 
+          dm-p3t1035xuk-p3t2030xuk-temperature-sensor-i2c-3c-bus-demo-app/GUI/host_setup/P3T1035XUK4.msi
+Origin: NXP (BSD-3-Clause)
+	CsvHelper 33.0.1(Apache-2.0) -https://www.nuget.org/packages/CsvHelper/33.0.1
+	ScottPlot 4.1.60 (MIT) - https://www.nuget.org/packages/ScottPlot/4.1.60
+	ScottPlot.WPF 4.1.60(MIT)-https://www.nuget.org/packages/ScottPlot.WPF/4.1.60
+	System.IO 4.3.0(MIT)- https://www.nuget.org/packages/System.IO/
+	System.IO.Ports 8.0.0(MIT)- https://www.nuget.org/packages/System.IO.Ports/8.0.0
+	System.Management 8.0.0(MIT)https://www.nuget.org/packages/System.Management/8.0.0
